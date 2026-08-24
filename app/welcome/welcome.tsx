@@ -338,7 +338,7 @@ export function Welcome() {
     <main className="dither-page">
       <div className="dither-bg">
         <Dither
-          waveColor={[0.5, 0.5, 0.5]}
+          waveColor={[0.42, 0.26, 0.68]}
           disableAnimation={false}
           enableMouseInteraction
           mouseRadius={0.3}

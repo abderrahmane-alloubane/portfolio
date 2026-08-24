@@ -91,7 +91,8 @@ void main() {
     float effect = 1.0 - smoothstep(0.0, mouseRadius, dist);
     f -= 0.5 * effect;
   }
-  vec3 col = mix(vec3(0.0), waveColor, f);
+  vec3 col = mix(vec3(0.02, 0.01, 0.04), waveColor, f);
+  col = mix(col, vec3(1.0), smoothstep(0.72, 1.05, f));
   gl_FragColor = vec4(col, 1.0);
 }`;
 
