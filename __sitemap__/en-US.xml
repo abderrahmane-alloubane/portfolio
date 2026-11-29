@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/portfolio/__sitemap__/style.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en" hreflang="en-US" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr" hreflang="fr-FR" />
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/en</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en" hreflang="en-US" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr" hreflang="fr-FR" />
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/w_96/abdo.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/fr</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr" hreflang="en-US" />
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/w_96/abdo.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/portfolio</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/portfolio" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/portfolio" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/en/about</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en/about" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en/about" hreflang="en-US" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/about" hreflang="fr-FR" />
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/w_256/abdo.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/en/contact</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en/contact" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en/contact" hreflang="en-US" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/contact" hreflang="fr-FR" />
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/en/works</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en/works" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/en/works" hreflang="en-US" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/works" hreflang="fr-FR" />
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/_/projects/atlasbarber.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/_/projects/macrotrack.png</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/fr/about</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/about" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/about" hreflang="en-US" />
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/w_256/abdo.jpg</image:loc>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/fr/contact</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/contact" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/contact" hreflang="en-US" />
+    </url>
+    <url>
+        <loc>https://abderrahmane-alloubane.github.io/portfolio/fr/works</loc>
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/works" hreflang="x-default" />
+        <xhtml:link rel="alternate" href="https://abderrahmane-alloubane.github.io/portfolio/fr/works" hreflang="en-US" />
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/_/projects/atlasbarber.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://abderrahmane-alloubane.github.io/_ipx/_/projects/macrotrack.png</image:loc>
+        </image:image>
+    </url>
+</urlset>
+<!-- XML Sitemap generated by @nuxtjs/sitemap v7.6.2 at 2026-11-29T00:35:45.512Z -->

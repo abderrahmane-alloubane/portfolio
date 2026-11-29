@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Fn as e,Mn as t,fn as n,ln as r,mn as i}from"#entry";import{n as a,r as o,t as s,u as c}from"./BIfJFdkn.js";var l={},u={class:`sm:mt-[50px]`};function d(c,l){return t(),n(`div`,null,[i(o,{class:`fixed right-1 z-50 top-1`}),i(a,{class:`fixed bottom-0 z-50 flex sm:bottom-auto sm:top-0`}),r(`div`,u,[e(c.$slots,`default`)]),i(s)])}var f=c(l,[[`render`,d]]);export{f as default};

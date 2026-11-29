@@ -1,0 +1,1 @@
+import{Nn as e,bn as t,cn as n,gn as r}from"#entry";var i=Symbol(`nuxt-ui.field-group`);function a(e){let r=t(i,void 0);return{orientation:n(()=>r?.value.orientation),size:n(()=>e?.size??r?.value.size)}}var o=r({name:`FieldGroupReset`,setup(t,{slots:r}){return e(i,n(()=>({size:void 0,orientation:void 0}))),()=>r.default?.()}});export{a as n,o as t};
