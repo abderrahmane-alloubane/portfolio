@@ -2,26 +2,36 @@
   "items": [
     {
       "name": "Flutter",
+      "description": "Cross-platform mobile apps from a single Dart codebase — the frontend of MacroTrack.",
+      "descriptionFr": "Applications mobiles multiplateformes à partir d'un seul code Dart — la partie front-end de MacroTrack.",
       "link": "https://flutter.dev/",
       "icon": "lucide:smartphone"
     },
     {
       "name": "SQL & noSQL databases",
+      "description": "Storing and querying structured data with PostgreSQL, or flexible documents when a project needs them.",
+      "descriptionFr": "Stocker et interroger des données structurées avec PostgreSQL, ou des documents flexibles quand le projet le demande.",
       "link": "https://en.wikipedia.org/wiki/Database",
       "icon": "lucide:database"
     },
     {
       "name": "Spring Boot",
+      "description": "Java backend APIs — business logic, authentication and the services the apps talk to.",
+      "descriptionFr": "API back-end en Java — logique métier, authentification et services consommés par les applications.",
       "link": "https://spring.io/projects/spring-boot",
       "icon": "lucide:leaf"
     },
     {
       "name": "C",
+      "description": "Low-level programming, and a clearer picture of memory, pointers and how software really works.",
+      "descriptionFr": "Programmation bas niveau et une meilleure idée de la mémoire, des pointeurs et du fonctionnement réel des logiciels.",
       "link": "https://en.wikipedia.org/wiki/C_(programming_language)",
       "icon": "lucide:code"
     },
     {
       "name": "Linux",
+      "description": "My everyday environment — shell, tooling, servers and getting things deployed.",
+      "descriptionFr": "Mon environnement quotidien — shell, outils, serveurs et mise en production.",
       "link": "https://www.linux.org/",
       "icon": "lucide:terminal"
     }

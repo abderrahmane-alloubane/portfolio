@@ -107,6 +107,8 @@ export const collections = {
       items: z.array(
         z.object({
           name: z.string().nonempty(),
+          description: z.string().nonempty(),
+          descriptionFr: z.string().optional(),
           link: z.string().url(),
           icon: z.string().nonempty(),
         }),

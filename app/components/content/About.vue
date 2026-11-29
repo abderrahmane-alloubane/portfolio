@@ -1,5 +1,9 @@
 <script setup lang="ts">
 const stack = await queryCollection('stack').first()
+const { locale } = useI18n()
+
+const descriptionFor = (item: { description: string, descriptionFr?: string }) =>
+  locale.value === 'fr' && item.descriptionFr ? item.descriptionFr : item.description
 </script>
 
 <template>
@@ -56,20 +60,29 @@ const stack = await queryCollection('stack').first()
           v-for="item in stack!.items"
           :key="item.name"
           white
+          class="w-full sm:w-[calc(50%-0.5rem)]"
         >
           <NuxtLink
             :to="item.link"
             target="_blank"
             :aria-label="item.name + ' link'"
-            class="flex gap-2 p-6"
+            class="flex h-full items-start gap-4 p-6"
           >
             <UIcon
               :name="item.icon"
-              class="size-9"
+              class="mt-0.5 size-8 shrink-0 text-white/80"
               :font-controlled="false"
               :alt="item.name + ' logo'"
               :aria-label="item.name + ' logo'"
             />
+            <div class="flex flex-col gap-1">
+              <span class="font-medium text-white/90">
+                {{ item.name }}
+              </span>
+              <span class="text-sm leading-relaxed text-muted">
+                {{ descriptionFor(item) }}
+              </span>
+            </div>
           </NuxtLink>
         </SpotlightCard>
       </div>
