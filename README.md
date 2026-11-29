@@ -60,6 +60,6 @@ pnpm lint       # ESLint
 ## Deployment
 
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which runs `pnpm generate` and
-publishes `.output/public` to GitHub Pages. In the repository settings, select
-**Settings → Pages → Build and deployment → Source: GitHub Actions** once; after that the
-workflow handles everything automatically.
+publishes `.output/public` to the `gh-pages` branch. GitHub Pages is configured to serve
+that branch from the repository root, so the site is available at
+https://abderrahmane-alloubane.github.io/portfolio/.
