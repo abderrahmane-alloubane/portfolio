@@ -1,0 +1,9 @@
+{
+  "name": "Atlas Barber",
+  "description": "A polished single-page booking site for a fictional Casablanca barber shop, built as a design-to-code showcase. Services, hover-zoom gallery, reviews, opening hours and a booking form that composes a WhatsApp message. French by default, with English and full RTL Arabic.",
+  "image": "/projects/atlasbarber.jpg",
+  "link": "https://abderrahmane-alloubane.github.io/atlaschair/",
+  "release": "2026",
+  "date": "2026",
+  "featured": true
+}

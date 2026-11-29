@@ -1,4 +1,20 @@
-.react-router
-build
-node_modules
-README.md
+# Versioning
+.git
+.gitignore
+.github
+
+# Dependencies
+**/node_modules
+**/dist
+**/.next
+**/.nuxt
+**/.output
+
+# Dev files
+.data
+.env*
+.editorconfig
+
+# CI/CD
+.gitlab-ci.yml
+.circleci

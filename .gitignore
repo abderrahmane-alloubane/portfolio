@@ -1,7 +1,28 @@
-.DS_Store
-.env
-/node_modules/
+# Nuxt dev/build outputs
+.output
+.nuxt
+.nitro
+.cache
+dist
 
-# React Router
-/.react-router/
-/build/
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.vercel
+.data
+
+rt_base
+
+.history
+.env*.local

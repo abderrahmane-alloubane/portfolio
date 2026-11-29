@@ -1,0 +1,9 @@
+{
+  "name": "MacroTrack",
+  "description": "Une application de suivi des macros et des calories, réalisée avec Flutter pour le front-end, Spring Boot pour le back-end et PostgreSQL, à l'aide de l'API Open Food Facts.",
+  "image": "/projects/macrotrack.png",
+  "link": "https://github.com/abderrahmane-alloubane/MacroTrack-FrontEnd",
+  "release": "2026",
+  "date": "2026",
+  "featured": true
+}

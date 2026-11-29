@@ -1,0 +1,9 @@
+{
+  "name": "Atlas Barber",
+  "description": "Un site de réservation d'une seule page pour un salon de coiffure fictif de Casablanca, réalisé comme une démonstration de design-to-code. Prestations, galerie avec zoom au survol, avis, horaires et un formulaire de réservation qui compose un message WhatsApp. Français par défaut, avec l'anglais et l'arabe en RTL complet.",
+  "image": "/projects/atlasbarber.jpg",
+  "link": "https://abderrahmane-alloubane.github.io/atlaschair/",
+  "release": "2026",
+  "date": "2026",
+  "featured": true
+}

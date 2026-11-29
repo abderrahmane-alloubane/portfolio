@@ -1,34 +1,44 @@
 {
   "name": "portfolio",
+  "author": "Alloubane Abderrahmane",
   "private": true,
   "type": "module",
+  "license": "Apache-2.0",
   "scripts": {
-    "build": "react-router build",
-    "dev": "react-router dev",
-    "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc"
+    "automd": "automd",
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "tsc --noEmit",
+    "start": "node .output/server/index.mjs",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
   },
+  "packageManager": "pnpm@11.29.0",
   "dependencies": {
-    "@react-router/node": "^8",
-    "@react-router/serve": "^8",
-    "@react-three/fiber": "^9.7.0",
-    "@react-three/postprocessing": "^3.1.0",
-    "isbot": "^5.1.36",
-    "ogl": "^1.0.11",
-    "postprocessing": "^6.39.4",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "react-router": "^8",
-    "three": "^0.185.1"
+    "@nuxt/content": "^3.17.0",
+    "@nuxt/devtools": "3.4.4",
+    "@nuxt/image": "2.2.1",
+    "@nuxt/scripts": "^0.13.4",
+    "@nuxt/ui": "^4.13.1",
+    "@nuxtjs/i18n": "^10.6.0",
+    "@nuxtjs/seo": "^3.4.0",
+    "@vueuse/core": "14.4.0",
+    "@vueuse/nuxt": "14.4.0",
+    "better-sqlite3": "^12.11.1",
+    "nuxt": "4.7.0",
+    "resend": "6.39.0",
+    "sitemap": "9.0.1",
+    "nuxt-studio": "1.8.2",
+    "ufo": "^1.6.4",
+    "vue-sonner": "2.0.9",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@react-router/dev": "^8",
-    "@tailwindcss/vite": "^4.2.2",
-    "@types/node": "^22",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "tailwindcss": "^4.2.2",
-    "typescript": "^5.9.3",
-    "vite": "^8.0.3"
+    "@nuxt/eslint-config": "1.17.0",
+    "automd": "0.4.3",
+    "eslint": "9.39.5"
   }
 }

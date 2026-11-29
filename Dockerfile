@@ -1,22 +1,28 @@
-FROM node:24-alpine AS development-dependencies-env
-COPY . /app
-WORKDIR /app
-RUN npm ci
+# Stage 1: Build Stage
+FROM node:24.22.3-alpine AS build
 
-FROM node:24-alpine AS production-dependencies-env
-COPY ./package.json package-lock.json /app/
 WORKDIR /app
-RUN npm ci --omit=dev
 
-FROM node:24-alpine AS build-env
-COPY . /app/
-COPY --from=development-dependencies-env /app/node_modules /app/node_modules
-WORKDIR /app
-RUN npm run build
+COPY pnpm-lock.yaml package.json ./
 
-FROM node:24-alpine
-COPY ./package.json package-lock.json /app/
-COPY --from=production-dependencies-env /app/node_modules /app/node_modules
-COPY --from=build-env /app/build /app/build
+COPY . .
+
+RUN npm install -g corepack@latest
+RUN corepack enable
+
+RUN pnpm install --frozen-lockfile --prod
+
+RUN pnpm run build
+
+# Stage 2: Final Stage
+FROM node:24.22.3-alpine AS final
+
 WORKDIR /app
-CMD ["npm", "run", "start"]
+
+COPY --from=build /app/.output .output
+
+RUN apk update && apk add --no-cache curl
+
+EXPOSE 3000
+
+CMD ["node", ".output/server/index.mjs"]

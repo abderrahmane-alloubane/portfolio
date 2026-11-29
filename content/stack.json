@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "name": "Flutter",
+      "link": "https://flutter.dev/",
+      "icon": "lucide:smartphone"
+    },
+    {
+      "name": "SQL & noSQL databases",
+      "link": "https://en.wikipedia.org/wiki/Database",
+      "icon": "lucide:database"
+    },
+    {
+      "name": "Spring Boot",
+      "link": "https://spring.io/projects/spring-boot",
+      "icon": "lucide:leaf"
+    },
+    {
+      "name": "C",
+      "link": "https://en.wikipedia.org/wiki/C_(programming_language)",
+      "icon": "lucide:code"
+    },
+    {
+      "name": "Linux",
+      "link": "https://www.linux.org/",
+      "icon": "lucide:terminal"
+    }
+  ]
+}
